@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/Dikac17/last-words-1-percent/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 [![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/Dikac17/last-words-1-percent/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
-A phone at 1% battery spends its very last electron on one final, heroic act — deleting its owner's search history — instead of begging for a charger.
+A phone at 1% battery spends its last breath on a confession: it saw your message hours ago — and chose not to reply.
 
 ## Run it
 
